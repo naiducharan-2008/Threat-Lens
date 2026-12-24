@@ -15,4 +15,4 @@ services:
       - key: PYTHON_VERSION
         value: "3.11.0"
       - key: CORS_ALLOWED_ORIGINS
-        value: https://charannaidu14.github.io
+        value: https://naiducharan-2008.github.io
