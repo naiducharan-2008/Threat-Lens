@@ -2,7 +2,7 @@
 
 window.THREATLENS_API_BASE =
   window.location.hostname === "naiducharan-2008.github.io"
-    ? "https://threat-lens-backend-bjvi.onrender.com"
+    ? "https://threat-lens-backend-tko3.onrender.com"
     : "";
 
 const apiHealthLink = document.querySelector("[data-api-health]");

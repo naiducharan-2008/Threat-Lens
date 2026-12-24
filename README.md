@@ -310,9 +310,10 @@ Connect this GitHub repository in the Render dashboard and deploy the Blueprint.
 It configures Gunicorn, the `/api/health` health check, and CORS for the GitHub
 Pages frontend at `https://naiducharan-2008.github.io`.
 
-After deploying, set the Render service URL assigned by Render as
-`window.THREATLENS_API_BASE` in `static/js/runtime-config.js`. The GitHub Pages
-frontend uses this base URL for scan and threat-feed API requests.
+The GitHub Pages frontend uses
+`https://threat-lens-backend-tko3.onrender.com` for scan and threat-feed API
+requests. Update `static/js/runtime-config.js` if Render assigns a different
+service URL.
 
 ```yaml
 # render.yaml excerpt
