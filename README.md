@@ -308,11 +308,11 @@ It runs entirely in the browser — no API key, no external calls, no data colle
 A `render.yaml` Blueprint is included for the `threat-lens-backend` web service.
 Connect this GitHub repository in the Render dashboard and deploy the Blueprint.
 It configures Gunicorn, the `/api/health` health check, and CORS for the GitHub
-Pages frontend at `https://charannaidu14.github.io`.
+Pages frontend at `https://naiducharan-2008.github.io`.
 
-The GitHub Pages frontend sends scan and threat-feed requests to
-`https://threat-lens-backend-bjvi.onrender.com`. The free Render service may
-take a short time to wake up after inactivity.
+After deploying, set the Render service URL assigned by Render as
+`window.THREATLENS_API_BASE` in `static/js/runtime-config.js`. The GitHub Pages
+frontend uses this base URL for scan and threat-feed API requests.
 
 ```yaml
 # render.yaml excerpt
