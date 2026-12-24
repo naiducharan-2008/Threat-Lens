@@ -1,0 +1,30 @@
+# -- Python bytecode ----------------------------------------------------------
+__pycache__/
+*.py[cod]
+
+# -- Test & coverage artefacts ------------------------------------------------
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.pytest_cache/
+
+# -- Virtual environments -----------------------------------------------------
+.venv/
+venv/
+env/
+
+# -- Environment / secrets ----------------------------------------------------
+.env
+.envrc
+
+# -- Editor metadata ----------------------------------------------------------
+.vscode/
+.idea/
+
+# -- OS noise -----------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# -- Bob-generated HTML report artefacts (not part of source) -----------------
+threatlens-*.html
